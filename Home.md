@@ -33,16 +33,7 @@ Welcome to the Evolving-Scheme-in-Billing- wiki!
 <hr data-start="991" data-end="994" class="">
 <h2 data-start="996" data-end="1034" class="">📘 Apache Parquet vs Apache Iceberg</h2>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-Feature | Parquet | Iceberg
--- | -- | --
-Format Type | Columnar storage format | Table format (built on Parquet, ORC, Avro)
-Schema Evolution | Limited (supports adding fields) | Full support (add/remove/change type with versioning)
-ACID Transactions | ❌ | ✅
-Partition Evolution | ❌ | ✅
-Metadata Management | Basic | Rich metadata with snapshot/version tracking
-Time Travel & Rollback | ❌ | ✅
-Merge/Delete/Update | ❌ | ✅
-File Format Support | Parquet, Avro, ORC | Parquet, Avro, ORC
+
 
 </div></div><!--EndFragment-->
 </body>
