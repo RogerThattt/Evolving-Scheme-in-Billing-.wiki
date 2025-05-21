@@ -31,7 +31,7 @@ Welcome to the Evolving-Scheme-in-Billing- wiki!
 </li>
 </ul>
 <hr data-start="991" data-end="994" class="">
-<h2 data-start="996" data-end="1034" class="">📘 Apache Parquet vs Apache Iceberg</h2>
+
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 
 
